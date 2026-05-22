@@ -1,0 +1,137 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background: #1a1a1a;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.app header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.app header h2 {
+  margin: 0.25rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: #c8c8c8;
+}
+
+.segment-meta {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0.25rem 0 1.5rem;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
+
+.rider-params {
+  background: #232323;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.rider-params h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #bbb;
+}
+
+.slider-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+  margin-bottom: 0.85rem;
+  font-size: 0.85rem;
+}
+
+.slider-row input[type="range"] {
+  width: 100%;
+}
+
+.slider-label {
+  color: #ccc;
+}
+
+.slider-value {
+  color: #fc4c02; /* Strava orange */
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+}
+
+.efforts-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.efforts-table th,
+.efforts-table td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #2c2c2c;
+}
+
+.efforts-table th {
+  background: #232323;
+  font-weight: 500;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #aaa;
+}
+
+.efforts-table th button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.efforts-table th button:hover {
+  color: #fc4c02;
+}
+
+.efforts-table tbody tr:hover {
+  background: #1f1f1f;
+}
+
+.delta-neg {
+  color: #4cd964;
+}
+
+.delta-pos {
+  color: #ff9f43;
+}
